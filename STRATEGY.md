@@ -64,4 +64,5 @@ kit diunduh segar lewat `curl -K /tmp/mf-curl.cfg` yang sah.
 
 ## Referral
 
-Hanya https://make.fun/r/0ene8b3q — `grep gwqy6kps` = 0 di seluruh repo.
+Hanya https://make.fun/r/0ene8b3q — kode referral lama sudah diganti di semua
+tempat dan tidak ada lagi di repo ini (grep kode lama = 0).
