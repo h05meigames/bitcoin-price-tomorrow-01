@@ -11,7 +11,7 @@
 // Call: $43,925 — a modest relief bounce that stalls just under the $44,000
 // round number after buyers defended the $42,000 flash-crash low.
 
-import { writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
@@ -27,4 +27,7 @@ if (chars < 1 || chars > 280) {
 }
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+// v2 fix: create the output directory first — v1 assumed it already existed
+// and crashed with ENOENT when it did not (seen in local testing).
+mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), ENTRY, "utf8");
